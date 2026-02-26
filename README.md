@@ -1,7 +1,5 @@
 Developer Handover: Chuks Kitchen 🍲
 
-Project Status: MVP Complete / Ready for Backend Integration
-
 1. Project Overview
 
 I built Chuks Kitchen to be more than just a menu; it’s a full-flow digital experience for a Nigerian food brand. It covers the entire user journey: from a high-impact landing page to an "Explore" menu with deep-linking, a customizable product modal, and a multi-step checkout process.
