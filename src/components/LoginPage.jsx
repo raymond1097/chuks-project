@@ -1,5 +1,6 @@
 import Footer from './Footer';
 import { Link } from 'react-router-dom';
+import { useEffect } from 'react';
 import { EyeIcon, LockIcon, MailIcon } from 'lucide-react';
 
 const LoginPage = () => {
